@@ -104,4 +104,116 @@ DESCRIPTION:Forex news in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ff-146586@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261201T150000Z
+DTEND:20261201T150500Z
+SUMMARY:🟠 [MEDIUM] US ISM Manufacturing PMI
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-149799@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261201T150000Z
+DTEND:20261201T150500Z
+SUMMARY:🟠 [MEDIUM] US JOLTS Job Openings
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/578-us-jolts-job-openings\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/578-us-jolts-job-openings
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146610@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261203T150000Z
+DTEND:20261203T150500Z
+SUMMARY:🟠 [MEDIUM] US ISM Services PMI
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/253-us-ism-services-pmi\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/253-us-ism-services-pmi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146938@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261204T133000Z
+DTEND:20261204T133500Z
+SUMMARY:🔴 [HIGH] US Average Hourly Earnings m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/159-us-average-hourly-earnings-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/159-us-average-hourly-earnings-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146913@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261204T133000Z
+DTEND:20261204T133500Z
+SUMMARY:🔴 [HIGH] US Non-Farm Employment Change
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/66-us-non-farm-employment-change\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/66-us-non-farm-employment-change
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146926@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261204T133000Z
+DTEND:20261204T133500Z
+SUMMARY:🔴 [HIGH] US Unemployment Rate
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/56-us-unemployment-rate\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/56-us-unemployment-rate
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148581@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261204T150000Z
+DTEND:20261204T150500Z
+SUMMARY:🟠 [MEDIUM] US Prelim UoM Consumer Sentiment
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148593@xauusd-calendar
+DTSTAMP:20261129T103015Z
+DTSTART:20261204T150000Z
+DTEND:20261204T150500Z
+SUMMARY:🟠 [MEDIUM] US Prelim UoM Inflation Expectations
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/236-us-prelim-uom-inflation-expectations\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/236-us-prelim-uom-inflation-expectations
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
