@@ -118,4 +118,130 @@ DESCRIPTION:Forex news in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ff-146501@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261209T190000Z
+DTEND:20261209T190500Z
+SUMMARY:🔴 [HIGH] US Federal Funds Rate
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/1-us-federal-funds-rate\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/1-us-federal-funds-rate
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146513@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261209T190000Z
+DTEND:20261209T190500Z
+SUMMARY:🔴 [HIGH] US FOMC Economic Projections
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/527-us-fomc-economic-projections\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/527-us-fomc-economic-projections
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146509@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261209T190000Z
+DTEND:20261209T190500Z
+SUMMARY:🔴 [HIGH] US FOMC Statement
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/4-us-fomc-statement\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/4-us-fomc-statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146521@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261209T193000Z
+DTEND:20261209T193500Z
+SUMMARY:🔴 [HIGH] US FOMC Press Conference
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/512-us-fomc-press-conference\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/512-us-fomc-press-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148370@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261210T133000Z
+DTEND:20261210T133500Z
+SUMMARY:🔴 [HIGH] US Core CPI m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/79-us-core-cpi-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/79-us-core-cpi-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-153059@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261210T133000Z
+DTEND:20261210T133500Z
+SUMMARY:🔴 [HIGH] US Core CPI y/y
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/933-us-core-cpi-yy\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/933-us-core-cpi-yy
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148341@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261210T133000Z
+DTEND:20261210T133500Z
+SUMMARY:🔴 [HIGH] US CPI m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/78-us-cpi-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/78-us-cpi-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148355@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261210T133000Z
+DTEND:20261210T133500Z
+SUMMARY:🔴 [HIGH] US CPI y/y
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/884-us-cpi-yy\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/884-us-cpi-yy
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-157603@xauusd-calendar
+DTSTAMP:20261206T102813Z
+DTSTART:20261211T190000Z
+DTEND:20261211T190500Z
+SUMMARY:🟠 [MEDIUM] US FOMC Member Waller Speaks
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/839-us-fomc-member-waller-speaks\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/839-us-fomc-member-waller-speaks
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
