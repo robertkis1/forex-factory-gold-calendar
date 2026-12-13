@@ -146,4 +146,102 @@ DESCRIPTION:Forex news in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ff-148406@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261215T133000Z
+DTEND:20261215T133500Z
+SUMMARY:🔴 [HIGH] US Core PPI m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/87-us-core-ppi-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/87-us-core-ppi-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148394@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261215T133000Z
+DTEND:20261215T133500Z
+SUMMARY:🔴 [HIGH] US PPI m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/86-us-ppi-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/86-us-ppi-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148048@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261216T133000Z
+DTEND:20261216T133500Z
+SUMMARY:🔴 [HIGH] US Core Retail Sales m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148036@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261216T133000Z
+DTEND:20261216T133500Z
+SUMMARY:🔴 [HIGH] US Retail Sales m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/102-us-retail-sales-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/102-us-retail-sales-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-146966@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261217T133000Z
+DTEND:20261217T133500Z
+SUMMARY:🟠 [MEDIUM] US Philly Fed Manufacturing Index
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148605@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261218T150000Z
+DTEND:20261218T150500Z
+SUMMARY:🟠 [MEDIUM] US Revised UoM Consumer Sentiment
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/54-us-revised-uom-consumer-sentiment\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/54-us-revised-uom-consumer-sentiment
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148617@xauusd-calendar
+DTSTAMP:20261213T083916Z
+DTSTART:20261218T150000Z
+DTEND:20261218T150500Z
+SUMMARY:🟠 [MEDIUM] US Revised UoM Inflation Expectations
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/238-us-revised-uom-inflation-expectations\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/238-us-revised-uom-inflation-expectations
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
