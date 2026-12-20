@@ -104,4 +104,60 @@ DESCRIPTION:Forex news in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ff-146889@xauusd-calendar
+DTSTAMP:20261220T062715Z
+DTSTART:20261222T150000Z
+DTEND:20261222T150500Z
+SUMMARY:🟠 [MEDIUM] US CB Consumer Confidence
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148238@xauusd-calendar
+DTSTAMP:20261220T062715Z
+DTSTART:20261223T133000Z
+DTEND:20261223T133500Z
+SUMMARY:🔴 [HIGH] US Core PCE Price Index m/m
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148313@xauusd-calendar
+DTSTAMP:20261220T062715Z
+DTSTART:20261223T133000Z
+DTEND:20261223T133500Z
+SUMMARY:🔴 [HIGH] US Final GDP q/q
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/28-us-final-gdp-qq\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/28-us-final-gdp-qq
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff-148317@xauusd-calendar
+DTSTAMP:20261220T062715Z
+DTSTART:20261223T133000Z
+DTEND:20261223T133500Z
+SUMMARY:🟠 [MEDIUM] US Final GDP Price Index q/q
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
