@@ -62,4 +62,18 @@ DESCRIPTION:Forex news in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ff-146530@xauusd-calendar
+DTSTAMP:20261227T085500Z
+DTSTART:20261230T190000Z
+DTEND:20261230T190500Z
+SUMMARY:🔴 [HIGH] US FOMC Meeting Minutes
+DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
