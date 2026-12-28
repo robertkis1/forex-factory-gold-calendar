@@ -63,8 +63,22 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ff-158776@xauusd-calendar
+DTSTAMP:20261228T200445Z
+DTSTART:20261228T143000Z
+DTEND:20261228T143500Z
+SUMMARY:🟠 [MEDIUM] US President Trump Speaks
+DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/645-us-president-trump-speaks\nVerify times before trading.
+URL:https://www.forexfactory.com/calendar/645-us-president-trump-speaks
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forex news in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ff-146530@xauusd-calendar
-DTSTAMP:20261228T081845Z
+DTSTAMP:20261228T200445Z
 DTSTART:20261230T190000Z
 DTEND:20261230T190500Z
 SUMMARY:🔴 [HIGH] US FOMC Meeting Minutes
