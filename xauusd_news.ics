@@ -7,50 +7,8 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:ff-148238@xauusd-calendar
-DTSTAMP:20261227T013504Z
-DTSTART:20261223T133000Z
-DTEND:20261223T133500Z
-SUMMARY:🔴 [HIGH] US Core PCE Price Index m/m
-DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm\nVerify times before trading.
-URL:https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Forex news in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ff-148313@xauusd-calendar
-DTSTAMP:20261227T013504Z
-DTSTART:20261223T133000Z
-DTEND:20261223T133500Z
-SUMMARY:🔴 [HIGH] US Final GDP q/q
-DESCRIPTION:Impact: HIGH\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/28-us-final-gdp-qq\nVerify times before trading.
-URL:https://www.forexfactory.com/calendar/28-us-final-gdp-qq
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Forex news in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ff-148317@xauusd-calendar
-DTSTAMP:20261227T013504Z
-DTSTART:20261223T133000Z
-DTEND:20261223T133500Z
-SUMMARY:🟠 [MEDIUM] US Final GDP Price Index q/q
-DESCRIPTION:Impact: MEDIUM\nCurrency: USD\nSource: https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq\nVerify times before trading.
-URL:https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Forex news in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ff-158776@xauusd-calendar
-DTSTAMP:20261230T075758Z
+DTSTAMP:20261230T161227Z
 DTSTART:20261228T143000Z
 DTEND:20261228T143500Z
 SUMMARY:🟠 [MEDIUM] US President Trump Speaks
@@ -64,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff-146530@xauusd-calendar
-DTSTAMP:20261230T075758Z
+DTSTAMP:20261230T161227Z
 DTSTART:20261230T190000Z
 DTEND:20261230T190500Z
 SUMMARY:🔴 [HIGH] US FOMC Meeting Minutes
